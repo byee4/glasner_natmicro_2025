@@ -1,0 +1,83 @@
+#!/usr/bin/env eCLIP_singleend
+###############################################################################
+# Collaborator Name  : Eric Van Nostrand
+#
+# Experiment Title   : ENCODE4 batch batch6
+#
+# Cell Line / Tissue : 293XT_tag
+#
+# Sample Specs       : 4 new RBPs to clip!
+#
+###############################################################################
+adapters:
+  class: File
+  path: /projects/ps-yeolab4/software/eclip/0.2.2/examples/inputs/a_adapters.fasta
+chrom_sizes:
+  class: File
+  path: /projects/ps-yeolab/genomes/hg19/hg19_and_vsv.chrom.sizes
+dataset: encode4_batch6
+randomer_length: '10'
+repeatElementGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab/genomes/RepBase18.05.fasta/species_specic/homo_sapiens_repbase
+samples:
+- - name: EV137_CLIP_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/E_HA_IP_3_S113_L007_R1_001.fastq.gz
+  - name: EV137_CLIP_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/E_HA_INPUT_3_S120_L007_R1_001.fastq.gz
+- - name: EV138_CLIP_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/E_FLAG_IP_3_S114_L007_R1_001.fastq.gz
+  - name: EV138_CLIP_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/E_FLAG_INPUT_3_S121_L007_R1_001.fastq.gz
+- - name: EV139_CLIP_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/H1_IP_3_S115_L007_R1_001.fastq.gz
+  - name: EV139_CLIP_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/H1_INPUT_3_S122_L007_R1_001.fastq.gz
+- - name: EV140_CLIP_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/M2_IP_3_S116_L007_R1_001.fastq.gz
+  - name: EV140_CLIP_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/M2_INPUT_3_S123_L007_R1_001.fastq.gz
+- - name: EV141_CLIP_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/M3_IP_3_S117_L007_R1_001.fastq.gz
+  - name: EV141_CLIP_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/M3_INPUT_3_S124_L007_R1_001.fastq.gz
+- - name: EV142_CLIP_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/M23_HA_IP_3_S118_L007_R1_001.fastq.gz
+  - name: EV142_CLIP_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/M23_HA_INPUT_3_S125_L007_R1_001.fastq.gz
+- - name: EV143_CLIP_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/M23_FLAG_IP_3_S119_L007_R1_001.fastq.gz
+  - name: EV143_CLIP_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/igm-storage1.ucsd.edu/181220_K00180_0734_BH2FYCBBXY_SR75_Combo/M23_FLAG_INPUT_3_S126_L007_R1_001.fastq.gz
+species: hg19_VSV
+speciesGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab/genomes/hg19/star_index_with_VSV/

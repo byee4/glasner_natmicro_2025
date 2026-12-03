@@ -1,0 +1,166 @@
+#!/usr/bin/env eCLIP_singleend
+###############################################################################
+# Collaborator Name  : Eric Van Nostrand
+#
+# Experiment Title   : EV245_EV256 (samples EV245 to EV256)
+#
+# Cell Line / Tissue : 
+#
+# Sample Specs       : 12 CLIPs IFIT2 and IFIT3 mapped to mm10 and VSV
+#
+###############################################################################
+chrom_sizes:
+  class: File
+  path: /projects/ps-yeolab3/bay001/annotations/mm10/mm10_and_VSV.chrom.sizes
+dataset: VSV
+
+species: mm10_vM15_VSV
+speciesGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab3/bay001/annotations/mm10/star_2_4_0i_gencode15_mm10_vsv_sjdb/
+randomer_length: '10'
+repeatElementGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab4/genomes/RepBase18.05.fasta/species_specic/mus_musculus_repbase_v2/
+samples:
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    name: EV245_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-2KO-INF-2B_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV245_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-2KO-INF-B_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    name: EV246_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-2KO-INF-3B_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV246_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-2KO-INF-B_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    name: EV247_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-2KO-VSV-INF-2-B_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV247_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-2KO-VSV-INF-B_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA2_adapters.fasta
+    name: EV248_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-2KO-VSV-INF-3-B_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV248_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-2KO-VSV-INF-B_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA3_adapters.fasta
+    name: EV249_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-3KO-INF-2-A_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV249_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-3KO-INF-A_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA4_adapters.fasta
+    name: EV250_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-3KO-INF-3-A_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV250_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-3KO-INF-A_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA3_adapters.fasta
+    name: EV251_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-3KO-VSV-INF-2-A_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV251_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-3KO-VSV-INF-A_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA3_adapters.fasta
+    name: EV252_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-3KO-VSV-INF-3-A_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV252_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-3KO-VSV-INF-A_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA4_adapters.fasta
+    name: EV254_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-3KO-INF-3-B_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV254_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-3KO-INF-B_R1_001.fastq.gz
+- - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA4_adapters.fasta
+    name: EV255_CLIP
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/IP-3KO-VSV-INF-2-B_R1_001.fastq.gz
+  - adapters:
+      class: File
+      path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+    name: EV255_INPUT
+    read1:
+      class: File
+      path: /projects/ps-yeolab4/seqdata/20200110_EricVN_IFITliai_merged/INPUT-3KO-VSV-INF-B_R1_001.fastq.gz
+
