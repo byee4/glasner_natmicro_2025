@@ -1,8 +1,8 @@
-# The IFIT2–IFIT3 antiviral complex targets short 5' untranslated regions on viral mRNAs for translation inhibition
+# The IFIT2–IFIT3 antiviral complex targets short 5’ untranslated regions on viral mRNAs for translation inhibition
 
 Code by Brian A. Yee for the eCLIP processing in:
 
-> Glasner DR, Todd C, Cook B, D'Urso A, Khosla S, Estrada E, Wagner JD, Bartels MD, Hung C-T, Ford PW, Prych J, Hatch KS, Yee BA, Ego KM, Liang Q, Holland SR, Case JB, Corbett KD, Diamond M, Lee B, Yeo GW, Herzik MA, Van Nostrand EL, Daugherty MD. The IFIT2–IFIT3 antiviral complex targets short 5' untranslated regions on viral mRNAs for translation inhibition. *Nature Microbiology* (2025). https://doi.org/10.1038/s41564-025-02138-w (PMID 41093992, PMC12570964)
+> Glasner DR, Todd C, Cook B, D'Urso A, Khosla S, Estrada E, Wagner JD, Bartels MD, Hung C-T, Ford PW, Prych J, Hatch KS, Yee BA, Ego KM, Liang Q, Holland SR, Case JB, Corbett KD, Diamond M, Lee B, Yeo GW, Herzik MA, Van Nostrand EL, Daugherty MD. The IFIT2–IFIT3 antiviral complex targets short 5’ untranslated regions on viral mRNAs for translation inhibition. *Nature Microbiology* (2025). https://doi.org/10.1038/s41564-025-02138-w (PMID 41093992, PMC12570964)
 
 The author contributions list B.A.Y. under "conducted investigations". Formal analysis and visualization are credited to other authors. This repo holds the reference-building scripts and eCLIP pipeline manifests that made the BAMs used downstream. It does not hold the figure code.
 
